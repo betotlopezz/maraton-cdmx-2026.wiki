@@ -1,8 +1,18 @@
-Este proyecto extrae y analiza los resultados oficiales del Maratón de la Ciudad de México 2026 (Telcel): 22,568 corredores, con su tiempo oficial y sus 8 tiempos parciales (splits) a lo largo de la ruta.
-
 This project is an extract and analysis of results of Mexico city marathon 2026: 22,568 particpants, official finish times and the checkpoint of the eight partial times (splits). 
 
 [Full analysis](https://hljorgea.substack.com/p/mexico-city-marathon-2026-facts-and)
+
+**Some insights: **
+
+This year, 30,000 bibs were up for grabs and sold out months in advance
+
+In this marathon, nearly every participant ran a positive split — a faster first half (21K) than second
+
+The 20 fastest finishers saw their pace fade by just 5% after kilometer 30. However, the field-wide average pace fade after kilometer 30 was 34%.
+
+Thirty-seven runners missed every single timing mat yet still crossed the finish line as official finishers. 
+
+700 runners had missing splits at two or more checkpoints and still finished.
 
 **About the code and the data**
 
