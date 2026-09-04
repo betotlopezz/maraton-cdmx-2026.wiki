@@ -2,7 +2,7 @@ This project is an extract and analysis of results of Mexico city marathon 2026:
 
 [Full analysis](https://hljorgea.substack.com/p/mexico-city-marathon-2026-facts-and)
 
-**Some insights: **
+**Some insights:**
 
 This year, 30,000 bibs were up for grabs and sold out months in advance
 
