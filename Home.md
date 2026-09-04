@@ -18,4 +18,4 @@ Thirty-seven runners missed every single timing mat yet still crossed the finish
 
 The repository includes the scrapper in Phyton used to extract the data and the final dataset (Anonymized). 
 
-El repositorio incluye el scraper en Python usado para extraer estos datos y el dataset final (anonimizado). Ver el [README](https://github.com/betotlopezz/maraton-cdmx-2026#readme) para el detalle técnico, el diccionario de datos y cómo correr el scraper.
+Check out the [README](https://github.com/betotlopezz/maraton-cdmx-2026#readme) to see more technical details, the data dictionary and instructions about how to run the scrapper. 
